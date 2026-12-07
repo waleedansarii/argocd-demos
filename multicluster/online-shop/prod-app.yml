@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/waleedansarii/argocd-demos.git
     targetRevision: main
-    path: multicluster/online-shop # Path within the repo
+    path: declarative_approach/online_shop
   destination:
     server: https://172.31.27.58:33894 # Production cluster API server URL here, run `argocd cluster list` to get the URL
     namespace: default
